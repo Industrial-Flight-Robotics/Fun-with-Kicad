@@ -1,2 +1,2 @@
-# Design-with-Kicad
-Digital Hardware Design using Kicad
+# Design with Kicad
+Hardware Design using Kicad
