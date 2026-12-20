@@ -1,2 +1,2 @@
-# Design with Kicad
+# Fun with Kicad
 Hardware Design using Kicad
