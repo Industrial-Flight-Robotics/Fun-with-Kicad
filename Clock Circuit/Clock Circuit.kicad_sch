@@ -1939,6 +1939,16 @@
 		)
 		(uuid "07e23f7c-7c4c-46d0-a41d-82d1e4fe90e2")
 	)
+	(label "GND"
+		(at 160.02 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "16a3be5b-a890-440f-bb40-90e0c7550d22")
+	)
 	(label "VDD_CLK_25MHz"
 		(at 142.24 146.05 0)
 		(effects
@@ -1948,6 +1958,16 @@
 			(justify left bottom)
 		)
 		(uuid "2c938a40-5bf5-42bf-ba35-70e3eb817fc6")
+	)
+	(label "3V3"
+		(at 64.77 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "518a6e37-089e-403b-b0b5-75d41512ca95")
 	)
 	(label "Clock_25_MHz_out"
 		(at 165.1 118.11 0)

@@ -679,7 +679,7 @@
 			(size 0.875 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(J1-Pin_2)")
+			(net "/3V3")
 			(pintype "passive")
 			(uuid "1aaef025-201d-4042-a42a-659ea0ab49a4")
 		)
@@ -708,7 +708,7 @@
 	(footprint "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
 		(layer "F.Cu")
 		(uuid "42f7ab18-bdc7-4fb9-9c6e-e9060070fa0e")
-		(at 180 80)
+		(at 180 78.1)
 		(descr "https://www.amphenolrf.com/library/download/link/link_id/595984/parent/132289/")
 		(tags "SMA")
 		(property "Reference" "J2"
@@ -1251,7 +1251,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "443a2825-a62b-4c89-ac8e-5af2a9a5f139")
-		(at 122.775 86.345 180)
+		(at 119.1 81.6 180)
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "J1"
@@ -1471,7 +1471,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J1-Pin_2)")
+			(net "/3V3")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "e3498498-d0a8-4f8e-bc90-0c7bf23f2551")
@@ -1650,11 +1650,11 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "5dd884e5-a786-4108-86a7-7052ab91b496")
-		(at 128.4 84.95 -90)
+		(at 128.4 80.3 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C5"
-			(at 0 -1.68 90)
+			(at -2.5 0 180)
 			(layer "F.SilkS")
 			(uuid "263b52ff-80ea-4d4c-932f-69391096c21d")
 			(effects
@@ -1665,7 +1665,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 0 1.68 90)
+			(at 2.7 -0.1 180)
 			(layer "F.Fab")
 			(uuid "aafc6204-93eb-4616-b161-b7ffcc22f97f")
 			(effects
@@ -1779,7 +1779,7 @@
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(J1-Pin_2)")
+			(net "/3V3")
 			(pintype "passive")
 			(uuid "caa8221d-20f1-413b-9fc0-5d9e6e5e8494")
 		)
@@ -3269,7 +3269,7 @@
 			)
 		)
 		(property "Value" "FerriteBead"
-			(at -2.3 1.55 0)
+			(at -7.8 0 0)
 			(layer "F.Fab")
 			(uuid "2c2a1d96-4724-4f71-9eec-325bed4a6ac2")
 			(effects
@@ -3383,7 +3383,7 @@
 			(size 0.875 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(J1-Pin_2)")
+			(net "/3V3")
 			(pintype "passive")
 			(uuid "16442a5d-9c56-41ef-a376-e9565432bd04")
 		)
@@ -3408,6 +3408,30 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(segment
+		(start 142.2 71.05)
+		(end 147.2 71.05)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "081ed0e1-0d31-4d4e-bf69-29d12f912635")
+	)
+	(segment
+		(start 142.2 72.95)
+		(end 147.2 72.95)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/VDD_CLK_100MHz")
+		(uuid "02723163-63ad-4d24-bb37-e09cd3f20802")
+	)
+	(segment
+		(start 128.4 79.35)
+		(end 134.45 79.35)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/3V3")
+		(uuid "1adf1380-cd72-432f-a910-76a35c9e34e4")
 	)
 	(embedded_fonts no)
 )
